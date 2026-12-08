@@ -1,0 +1,28 @@
+{
+  "bug": "QN-P2-324",
+  "source": "github.com/MoatazNegm/qnlean branch qnlean @ 9cc1a07 + NATS trial merges (local branch nats-trial-20261208 @ 580919e, includes QN-P1-178 a894fbb)",
+  "boundary": [
+    "features/changeover/ui/ChangeoverPanel.tsx",
+    "features/changeover/server/msChangeover.js"
+  ],
+  "stubs": [
+    "client/src/shared/BusyButton.tsx",
+    "client/src/shared/netHealth.ts",
+    "client/src/shared/panelKit.ts",
+    "server/msOps.js",
+    "tests/harness.js"
+  ],
+  "tests": [
+    "tests/changeover-report.test.js"
+  ],
+  "external_packages": [
+    "react"
+  ],
+  "round": "r2 (re-offer)",
+  "change_only": [
+    "features/changeover/ui/ChangeoverPanel.tsx"
+  ],
+  "read_only": [
+    "features/changeover/server/msChangeover.js"
+  ]
+}
